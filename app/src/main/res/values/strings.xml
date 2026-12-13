@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">Sonora Hi-Fi</string>
+
+    <!-- Navigation tabs -->
+    <string name="tab_songs">Canciones</string>
+    <string name="tab_albums">Álbumes</string>
+    <string name="tab_artists">Artistas</string>
+    <string name="tab_playlists">Listas</string>
+    <string name="tab_folders">Carpetas</string>
+
+    <!-- Top bar & screens -->
+    <string name="search_hint">Buscar canciones, álbumes, artistas…</string>
+    <string name="action_equalizer">Ecualizador</string>
+    <string name="action_appearance">Apariencia</string>
+    <string name="action_sleep_timer">Temporizador</string>
+    <string name="action_import_audio">Importar audio</string>
+    <string name="action_add_folder">Explorar carpeta</string>
+    <string name="action_rescan">Escanear biblioteca</string>
+    <string name="action_back">Volver</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Eliminar</string>
+
+    <!-- Playback controls -->
+    <string name="cd_play">Reproducir</string>
+    <string name="cd_pause">Pausar</string>
+    <string name="cd_next">Siguiente canción</string>
+    <string name="cd_previous">Canción anterior</string>
+    <string name="cd_shuffle">Reproducción aleatoria</string>
+    <string name="cd_repeat">Modo de repetición</string>
+    <string name="cd_lyrics">Letras sincronizadas</string>
+    <string name="cd_edit_tags">Editar etiquetas ID3</string>
+    <string name="cd_album_art">Carátula del álbum</string>
+    <string name="cd_more_options">Más opciones</string>
+
+    <!-- Empty & permission states -->
+    <string name="permission_audio_title">Acceso a tu música local</string>
+    <string name="permission_audio_desc">Concede permiso para leer tu almacenamiento interno y tarjeta SD (MP3, FLAC, WAV, AAC, OGG, ALAC, WMA, Opus).</string>
+    <string name="permission_audio_button">Permitir acceso</string>
+    <string name="empty_library_title">Tu biblioteca está vacía</string>
+    <string name="empty_library_desc">No se encontraron archivos de audio aún. Escanea el dispositivo o importa archivos y carpetas locales directamente.</string>
+
+    <!-- Appearance & Themes -->
+    <string name="appearance_title">Apariencia y Fondo</string>
+    <string name="theme_section_title">Modo visual</string>
+    <string name="theme_light">Modo Claro</string>
+    <string name="theme_dark">Modo Oscuro</string>
+    <string name="theme_amoled">Negro Puro (AMOLED)</string>
+    <string name="theme_dynamic">Fondo Dinámico</string>
+    <string name="custom_bg_section">Imagen de fondo personalizada</string>
+    <string name="pick_gallery_image">Elegir de galería</string>
+    <string name="clear_custom_bg">Quitar imagen</string>
+    <string name="bg_opacity_label">Opacidad del fondo</string>
+    <string name="bg_blur_label">Desenfoque (Blur)</string>
+
+    <!-- Equalizer & Audio Engine -->
+    <string name="eq_title">Ecualizador y Motor Hi-Fi</string>
+    <string name="eq_enable">Activar ecualizador de 10 bandas</string>
+    <string name="eq_presets">Perfiles</string>
+    <string name="eq_save_custom">Guardar perfil</string>
+    <string name="eq_custom_name_hint">Nombre del perfil (ej. Audífonos Studio)</string>
+    <string name="eq_bass_boost">Refuerzo de graves</string>
+    <string name="eq_virtualizer">Virtualizador espacial</string>
+    <string name="eq_balance">Balance de canales (L / R)</string>
+    <string name="eq_crossfade">Fundido cruzado (Crossfade)</string>
+    <string name="eq_gapless_active">Gapless activo (sin pausas)</string>
+
+    <!-- Lyrics -->
+    <string name="lyrics_title">Letras sincronizadas</string>
+    <string name="lyrics_not_found">No se encontró un archivo .lrc junto a esta pista.</string>
+    <string name="lyrics_load_lrc">Cargar archivo .lrc</string>
+
+    <!-- Sleep Timer -->
+    <string name="sleep_timer_title">Temporizador de apagado</string>
+    <string name="sleep_timer_end_of_track">Al finalizar la canción actual</string>
+    <string name="sleep_timer_cancel">Desactivar temporizador</string>
+
+    <!-- ID3 Tag Editor -->
+    <string name="tag_editor_title">Editor de etiquetas ID3</string>
+    <string name="tag_title_label">Título</string>
+    <string name="tag_artist_label">Artista</string>
+    <string name="tag_album_label">Álbum</string>
+    <string name="tag_change_cover">Cambiar carátula</string>
+    <string name="tag_reset_cover">Restaurar original</string>
+
+    <!-- Playlists -->
+    <string name="playlist_create">Nueva lista</string>
+    <string name="playlist_name_hint">Nombre de la lista</string>
+    <string name="playlist_add_to">Añadir a lista</string>
+    <string name="playlist_empty">Esta lista aún no tiene canciones.</string>
+
+    <!-- Folders -->
+    <string name="folders_internal">Almacenamiento interno</string>
+    <string name="folders_sd">Tarjeta SD / Externo</string>
+    <string name="folders_saf_hint">Añade cualquier carpeta de tu almacenamiento interno o tarjeta SD.</string>
+</resources>

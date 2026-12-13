@@ -1,0 +1,6 @@
+{
+  "name": "Sonora Hi-Fi",
+  "description": "Reproductor de música local nativo para Android con ExoPlayer (Media3), gapless y crossfade, ecualizador de 10 bandas, temas dinámicos, letras LRC sincronizadas, explorador de carpetas y editor ID3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
